@@ -1,0 +1,37 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Python / cachés
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Datos privados del usuario (mantener estructura con .gitkeep)
+input/*
+!input/.gitkeep
+
+output/*
+!output/.gitkeep
+
+masks/*
+!masks/.gitkeep
+
+models/*
+!models/.gitkeep
+
+# Depuración, experimentos y logs
+debug_eval/
+*.log
+*.tmp
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

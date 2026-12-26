@@ -1,0 +1,11 @@
+# Para soporte GPU NVIDIA CUDA (recomendado), instala primero PyTorch con CUDA:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+# Para solo CPU:
+#   pip install torch torchvision
+
+simple-lama-inpainting
+gradio>=6.0.0
+huggingface_hub>=1.4.0
+opencv-python
+pillow
+numpy
